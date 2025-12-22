@@ -1,0 +1,30 @@
+{
+    // Use o IntelliSense para saber mais sobre os atributos possíveis.
+    // Focalizar para exibir as descrições dos atributos existentes.
+    // Para obter mais informações, acesse: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Dev",
+            "type": "go",
+            "request": "launch",
+            "mode": "debug",
+            "program": "${workspaceFolder}/cmd/main.go",
+            "env": {
+                "DATABASE_USERNAME": "user",
+                "DATABASE_PASSWORD": "pass123",
+                "DATABASE_NAME": "meu-postgres",
+                "DATABASE_HOST": "localhost",
+                "DATABASE_PORT": "5432",
+                "SERVICE_NAME": "boilerplate-go-architecture-hexagonal",
+                "SERVICE_VERSION": "v1",
+                "ENVIRONMENT": "dev",
+                // "OTLP_EXPORTER_ENDPOINT": "127.0.0.1:4317",
+                // "DATABASE_MAX_IDLE_CONNS": "5",
+                // "DATABASE_MAX_OPEN_CONNS": "5",
+                // "DATABASE_CONN_MAX_IDLE_TIME": "",
+                // "DATABASE_CONN_MAX_LIFE_TIME": "",
+            }
+        }
+    ]
+}
